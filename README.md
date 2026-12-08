@@ -37,12 +37,6 @@ Minimap button: left-click opens the options, right-click shows/moves the icon, 
 
 ## Compatibility
 
-The `.toc` is set to interface version `16001`. If the addon shows as out of date on your client, update the `## Interface:` line. You can find your client's number with:
-
-```
-/dump (select(4, GetBuildInfo()))
-```
-
 The addon compartment entry only appears on clients that support it; everything else works without it.
 
 ## License
