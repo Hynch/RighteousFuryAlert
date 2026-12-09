@@ -135,6 +135,9 @@ local function UpdateAlert()
         return
     end
     alert:EnableMouse(false)
+    -- Buffs can't be read reliably in combat, so freeze the current state
+    -- and re-check when combat ends (PLAYER_REGEN_ENABLED).
+    if UnitAffectingCombat("player") then return end
     if ShouldBeActive() and not UnitIsDeadOrGhost("player") and not HasRighteousFury() then
         alert:Show()
     else
@@ -391,6 +394,7 @@ events:SetScript("OnEvent", function(self, event, arg1)
             self:RegisterEvent("PLAYER_ALIVE")
             self:RegisterEvent("PLAYER_UNGHOST")
             self:RegisterEvent("PLAYER_SPECIALIZATION_CHANGED")
+            self:RegisterEvent("PLAYER_REGEN_ENABLED")
         end
         self:UnregisterEvent("ADDON_LOADED")
         UpdateAlert()

@@ -2,8 +2,7 @@
 ## Title: Righteous Fury Alert
 ## Notes: Alerts you when Righteous Fury is missing (Paladin only).
 ## Author: Hynch
-## Version: 1.0.0
-## X-Website: https://www.curseforge.com/wow/addons/hynchs-righteous-fury-alert
+## Version: 1.0.1
 ## SavedVariables: RighteousFuryAlertDB
 ## IconTexture: Interface\Icons\Spell_Holy_SealOfFury
 ## AddonCompartmentFunc: RFA_OnAddonCompartmentClick
